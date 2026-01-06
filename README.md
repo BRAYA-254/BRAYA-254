@@ -43,15 +43,6 @@ Simple web pages and layouts built with HTML & CSS
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=BRAYA-254&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BRAYA-254&theme=tokyonight" />
-</p>
 
 ---
 
